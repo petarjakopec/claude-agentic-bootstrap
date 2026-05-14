@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-plugin-manifest.json",
+  "name": "agentic-bootstrap",
+  "description": "Vibe-coding architect: investigates Claude Code's ecosystem and your codebase, then builds optimal agentic config per project. Provides /agentic-bootstrap:init and /agentic-bootstrap:refresh.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Petar Jakopec",
+    "email": "petar.jakopec0@gmail.com",
+    "url": "https://github.com/petarjakopec"
+  },
+  "homepage": "https://github.com/petarjakopec/claude-agentic-bootstrap",
+  "repository": "https://github.com/petarjakopec/claude-agentic-bootstrap",
+  "license": "MIT",
+  "keywords": [
+    "bootstrap",
+    "setup",
+    "claude-code",
+    "agentic",
+    "rules",
+    "skills",
+    "mcps",
+    "plugins",
+    "investigation",
+    "vibe-coding"
+  ],
+  "dependencies": [
+    "claude-md-management",
+    "claude-code-setup",
+    "skill-creator"
+  ]
+}
